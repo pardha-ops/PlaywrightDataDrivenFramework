@@ -1,0 +1,22 @@
+{
+  "name": "playwright-data-driven-framework",
+  "version": "1.0.0",
+  "description": "F3 — Data-Driven Testing Framework on OrangeHRM",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:login": "npx playwright test tests/login.spec.ts",
+    "test:pim": "npx playwright test tests/pim.spec.ts",
+    "test:leave": "npx playwright test tests/leave.spec.ts",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6"
+  }
+}

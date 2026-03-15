@@ -1,0 +1,17 @@
+[
+  {
+    "scenario":      "valid employee ID",
+    "employeeId":    "0001",
+    "expectResults": true
+  },
+  {
+    "scenario":      "invalid employee ID",
+    "employeeId":    "9999",
+    "expectResults": false
+  },
+  {
+    "scenario":      "empty employee ID",
+    "employeeId":    "",
+    "expectResults": true
+  }
+]

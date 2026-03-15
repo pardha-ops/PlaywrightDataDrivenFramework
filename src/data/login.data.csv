@@ -1,0 +1,5 @@
+scenario,username,password,expectSuccess,errorMessage
+valid admin credentials,Admin,admin123,true,
+invalid username,wronguser,admin123,false,Invalid credentials
+invalid password,Admin,wrongpassword,false,Invalid credentials
+empty username,,admin123,false,Invalid credentials

@@ -1,0 +1,29 @@
+[
+  {
+    "scenario":      "valid admin credentials",
+    "username":      "Admin",
+    "password":      "admin123",
+    "expectSuccess": true
+  },
+  {
+    "scenario":      "invalid username",
+    "username":      "wronguser",
+    "password":      "admin123",
+    "expectSuccess": false,
+    "errorMessage":  "Invalid credentials"
+  },
+  {
+    "scenario":      "invalid password",
+    "username":      "Admin",
+    "password":      "wrongpassword",
+    "expectSuccess": false,
+    "errorMessage":  "Invalid credentials"
+  },
+  {
+    "scenario":      "empty username",
+    "username":      "",
+    "password":      "admin123",
+    "expectSuccess": false,
+    "errorMessage":  "Invalid credentials"
+  }
+]
