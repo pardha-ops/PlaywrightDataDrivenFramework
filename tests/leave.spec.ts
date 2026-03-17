@@ -8,6 +8,9 @@ test.describe("Leave — Factory Data Driven", () => {
   for (const data of leaveData) {
     test(data.scenario, async ({ authenticatedPage, leavePage }) => {
       await leavePage.navigate();
+      console.log(
+        `Testing scenario: ${data.scenario} — ${data.leaveType} from ${data.fromDate} to ${data.toDate}`,
+      );
 
       await leavePage.assignLeave(
         data.employee,
